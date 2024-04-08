@@ -42,9 +42,9 @@ The displays can show the following information:
 ## How to display data on the displays
 If you want to use the display as a platform display, you need to connect it to a display link to a track station. There you then have to select the “Advanced displays” mode in the display link for it to work. In addition to the filter known from Create's display boards, you can also adjust other things, such as column width of the train name.
 
-If you use the displays on your train, you don't need to do anything. The display automatically gets the data from the train, if the train is valid. Learn more about train validation here.
+If you use the displays on your train, you don't need to do anything. The display automatically gets the data from the train, if the train is valid. Learn more about train validation [here](https://github.com/MisterJulsen/Create-Train-Navigator/wiki/Train-validation).
 
 ## Troubleshooting
 - After a train has been freshly assembled, it must first run one cycle before the displays show everything correctly. This also applies if the world or server has been restarted. Until then, "Out of service" or false information will be displayed.
 - The display will show "Out of service" or nothing if the wrong type is selected for the wrong purpose. You cannot use platform displays on trains and train displays on platforms (or outside of contraptions).
-- Make sure your train is valid. Invalid trains won't be tracked by the navigator. Learn more about train validation here.
+- Make sure your train is valid. Invalid trains won't be tracked by the navigator. Learn more about train validation [here](https://github.com/MisterJulsen/Create-Train-Navigator/wiki/Train-validation).
