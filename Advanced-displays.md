@@ -40,7 +40,7 @@ The displays can show the following information:
 - Current date (Minecraft day and the current world time)
 
 ## How to display data on the displays
-If you want to use the display as a platform display, you need to connect it to a display link to a track station. There you then have to select the “Advanced displays” mode in the display link for it to work. In addition to the filter known from Create's display boards, you can also adjust other things, such as column width of the train name.
+If you want to use the display as a platform display, you need to connect it with a display link to a track station. There you have to select the "Advanced displays" mode in the display link for it to work. In addition to the filter known from Create's display boards, you can also adjust other things, such as column width of the train name.
 
 If you use the displays on your train, you don't need to do anything. The display automatically gets the data from the train, if the train is valid. Learn more about train validation [here](https://github.com/MisterJulsen/Create-Train-Navigator/wiki/Train-validation).
 
