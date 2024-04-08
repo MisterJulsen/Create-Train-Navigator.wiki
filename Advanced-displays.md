@@ -17,11 +17,11 @@ There are 3 different variants and 2 areas of application:
 > [!IMPORTANT]
 > You may not see what you want immediately after setting up the display. See "Troubleshooting" below to learn about possible problems and how to solve them. Sometimes you just have to wait a little until everything warms up.
 
-## Level of details
+## Level of detail
 For any of the three types there are three levels of detail:
 - **Simple**: _Only the most important information will be shown._
-- **Detailed:** _The most important information with additional details will be shows (e.g. stopovers)._
-- **Informative:** _All information will be shows with additional details that may be interesting._
+- **Detailed:** _The most important information with additional details will be shown (e.g. stopovers)._
+- **Informative:** _All information will be shown with additional details that may be interesting._
 
 ## What is displayed?
 
