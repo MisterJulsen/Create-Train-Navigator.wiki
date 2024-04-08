@@ -38,4 +38,4 @@ In here you can adjust your search results. For example, you can set the minimum
 You can also choose which train groups should be used and which should not (if defined). Let's say there is a train group "Subway" and you deactivate this group, then no subways will be suggested in your search results.
 
  ## Global settings
-> See global settings.
+> See [Global Settings](https://github.com/MisterJulsen/Create-Train-Navigator/wiki/Global-Settings).
