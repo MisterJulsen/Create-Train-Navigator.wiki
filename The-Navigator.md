@@ -1,4 +1,3 @@
-# The Navigator
 This item is one of the core features of this mod. It is inspired by the DB Navigator, which is an app in Germany, where among other things, you can get possible train connections in your world between two train stations. The route suggestions also contains additional information such as departure times (with real-time display), stopovers, transfers (with transfer times), departure platforms and much more information.
 To open it's menu, simply `right-click` the item.
 
