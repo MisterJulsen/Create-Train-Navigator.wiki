@@ -1,4 +1,3 @@
-# Global Settings (admin feature)
 Depending on the server settings and your permission level on the server, you will see a button with a gear to edit the global settings. The Global Settings are the main feature for organizing the navigator on the server side for everyone. There you can create station tags or trian groups, but also exclude trains or track stations.
 
 > [!IMPORTANT]
