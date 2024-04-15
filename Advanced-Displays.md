@@ -1,4 +1,3 @@
-# Advanced Displays
 Advanced displays are improved variants of the display board with expanded features, especially in relation to trains and train stations. They do not require any form of energy and can therefore be used in a variety of ways.
 
 - The displays are available in different versions that are not compatible with each other, but they all work equally.
