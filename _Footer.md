@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Find Create Railways Navigator Mod here</h1>
+<h1>Get Create Railways Navigator Mod here</h1>
 <p></p>
 <ul>
 <a href="https://discord.gg/AeSbNgvc7f"><img src="https://i.imgur.com/YnDoeHs.png" alt="Discord"></a>
