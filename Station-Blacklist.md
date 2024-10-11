@@ -1,0 +1,3 @@
+This list contains all train stations that should not be used in the navigation or route calculation. However, trains that have these stations in their schedule are still suggested and displayed. The stations are just ignored in the route and it is not possible to get on, off or change trains there. This feature is useful for hiding stations that are not intended for passenger rail transport or that fulfill a technical function, e.g. stations in depots, stations for construction tracks, etc.
+> [!WARNING]
+> Stations are excluded by their name, which means that all stations with the same name will be excluded! If this is a problem, use different names for the stations you want to exclude.
