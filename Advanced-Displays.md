@@ -1,6 +1,6 @@
 The Advanced Displays are an advanced version of Create's display boards. Unlike the display boards, which are simply designed to display text, CRN's Advanced Displays are specialized for trains and platforms. You can edit the display settings by clicking on it with a wrench.
 
-## Catrgories and Types
+## Categories and Types
 There are several categories of the displays that can be used. Basically, there are displays for trains and displays for stations. Please note that the displays only work where they are intended for. A display designed for a train will therefore not show anything on a train station.
 Depending on the category, different variants can be selected. Each variant presents the information differently, so choose the one you like best.
 
