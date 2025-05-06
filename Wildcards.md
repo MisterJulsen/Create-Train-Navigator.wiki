@@ -17,6 +17,6 @@ If you now have several stations (see data source) and want the train to have th
 Other examples are:
 | Pattern | Valid Entries |
 | - | - |
-| `Station *B` | `Station 3B` |
-| `S*n*` | `Station 1`, `Station 2`, `Station 3B`, `Station4` |
+| `Station *b` | `Station 3b` |
+| `S*n*` | `Station 1`, `Station 2`, `Station 3b`, `Station4` |
 | `*5` | `Depot 5` |
