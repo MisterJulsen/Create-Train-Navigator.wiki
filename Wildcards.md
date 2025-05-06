@@ -1,7 +1,7 @@
 Wildcards (`*`) are placeholders for any number of characters in a text. All entries from a data source are valid that matches the corresponding pattern.
 
 ## Example
-> [! Info]
+> [!INFO]
 > This example is about wildcards in Train Schedules. The same applies to display links and other uses of wildcards.
 
 We have a data source: `Station 1`,` Station 2`, `Station 3b`,` Station4`, `Depot 5`,` My Station 6`
