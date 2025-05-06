@@ -3,11 +3,11 @@ Details about the various options in the Global Settings can be found in the ind
 The Global Settings can be accessed wherever they are needed. For example, in the Navigator, the display settings, etc.
 
 ## Add multiple entries at once
-To make work easier, wildcards can be used to add several entries at once that match the pattern. This works with station tags, all blacklists andand Train Lines/Categories.
+To make work easier, wildcards can be used to add several entries at once that match the pattern. This works with station tags, all blacklists and Train Lines/Categories.
 
 Example:
-Data source: `Station 1`,` Station 2`, `Station 3b`,` Station4`, `Depot 5`,` My Station 6`
-The pattern `Station *` adds the entries `Station 1`,` Station 2`, `Station 3b` to the list.
+Data source: `Station 1`, `Station 2`, `Station 3b`, `Station4`, `Depot 5`, `My Station 6`
+The pattern `Station *` adds the entries `Station 1`, `Station 2`, `Station 3b` to the list.
 
 ## Wildcards in Station Tags
 There is an additional feature for Station Tags that the wildcards in the station string can be used to automatically set the platform string.
