@@ -10,7 +10,7 @@ By clicking on the Lock icon, the entry can be locked or unlocked. Locked entrie
 A list of players who are allowed to make changes to this entry. They cannot change permissions.
 
 ## Admin Mode
-All players who meet the permission level defined in the config. These players can edit any entry (event the permissions), regardless of whether it is blocked or who owns it. A minimum permission level of `0` (not recommended!) means that the permissions system is deactivated. A permission level of `-1` prevents everybody to edit the settings (even operators/server owners).
+All players who meet the permission level defined in the config. These players can edit any entry (even the permissions), regardless of whether it is blocked or who owns it. A minimum permission level of `0` (not recommended!) means that the permissions system is deactivated. A permission level of `-1` prevents everybody to edit the settings (even operators/server owners).
 
 ## Global Settings Read only Mode
 If access to the global settings is deactivated in the config, players can still view them in Read only mode. However, they cannot make any changes, even if they are owners of entries.
