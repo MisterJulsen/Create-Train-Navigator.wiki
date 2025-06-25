@@ -18,3 +18,6 @@ Texts can be written as plain text or in the [JSON Text Component Format](https:
 | Placeholder | Result |
 | - | - |
 | `time` | Inserts the current time formatted according to the client config. |
+
+# Displaying data from other sources
+The Advanced Displays are also capable of displaying data from other sources, such as boiler status, for example. Please note, however, that the format is very simple, and the information is presented as plain static text. The Advanced Displays are optimized and designed for trains and are not meant to be used for other purposes.
